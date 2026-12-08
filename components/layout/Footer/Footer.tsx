@@ -34,8 +34,8 @@ export default function Footer({ locale = "fr" }: FooterProps) {
       contact: "Contact",
       legal: "Mentions légales",
       copyright: "Tous droits réservés",
-      designCredit:
-        "Ce site web a été conçu et créé par christophetesconidev.com",
+      designCredit: "Ce site web a été conçu et créé par Christophe Tesconi",
+      designCreditUrl: "https://www.christophetesconidev.com/fr",
     },
     en: {
       brand: "Phoenix Accueil",
@@ -57,8 +57,8 @@ export default function Footer({ locale = "fr" }: FooterProps) {
       contact: "Contact",
       legal: "Legal Notice",
       copyright: "All rights reserved",
-      designCredit:
-        "This website was designed and created by christophetesconidev.com",
+      designCredit: "This website was designed and created by Christophe Tesconi",
+      designCreditUrl: "https://www.christophetesconidev.com/en",
     },
   };
 
@@ -283,9 +283,9 @@ export default function Footer({ locale = "fr" }: FooterProps) {
           © {currentYear} {text.brand}. {text.copyright}
           <br />
           <a
-            href="https://christophetesconidev.com/"
+            href={text.designCreditUrl}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="nofollow noopener noreferrer"
             className={styles.designCredit}
           >
             {text.designCredit}
